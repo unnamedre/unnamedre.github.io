@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /stats/
+sitemap: false
+---
+{%- assign op3_url = "https://op3.dev/show/" | append: site.podcast.guid -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to show stats</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ op3_url }}">
+  <meta http-equiv="refresh" content="0; url={{ op3_url }}">
+  <script>location.replace("{{ op3_url }}");</script>
+</head>
+<body>
+  <p>Redirecting to <a href="{{ op3_url }}">{{ op3_url }}</a>.</p>
+</body>
+</html>
